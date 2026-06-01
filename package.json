@@ -104,7 +104,7 @@
     "@types/recharts": "^1.8.29",
     "@types/ssh2-streams": "^0.1.12",
     "@types/webtorrent": "^0.109.7",
-    "@types/youtube": "^0.0.50",
+    "@types/youtube": "^0.2.0",
     "husky": "^4.3.8",
     "lint-staged": "^13.3.0",
     "prettier": "^3.2.4",
